@@ -1,0 +1,14 @@
+{
+  "name": "Exynos",
+  "description": "Exynos WhatsApp Bot",
+  "stack": "container",
+  "env": {
+    "SESSION_ID": { "description": "EXYNOS~XXXXXXXX from the session site", "required": true },
+    "SESSION_URL": { "description": "Session site URL", "value": "https://exynos-session.up.railway.app" },
+    "BOT_INFO": { "description": "BotName;OwnerName;PhotoURL", "value": "Exynos;JunO GameR;https://cosmo-uploader.onrender.com/dl/KLQny1Y_Bq76" },
+    "OWNER_NUMBER": { "description": "Owner number with country code, e.g. 919876543210", "required": false },
+    "PREFIX": { "description": "Command prefix. null = no prefix. Emoji also works.", "value": "." },
+    "MODE": { "description": "public or private", "value": "public" }
+  },
+  "formation": { "worker": { "quantity": 1, "size": "free" } }
+}
