@@ -1,9 +1,9 @@
 {
-  "version": "5.1.2",
+  "version": "5.1.3",
   "changes": [
+    "Menu photo only, no link text",
     "Menu one bubble fixed",
     "Owner name Exynos",
-    "WhatsApp update command",
-    "Menu footer Exynos"
+    "WhatsApp update command"
   ]
 }
