@@ -228,6 +228,7 @@ This project is not affiliated with or endorsed by WhatsApp or Meta. Use it at y
 
 <div align="center">
 
-Powered by [Baileys](https://github.com/WhiskeySockets/Baileys) &nbsp;|&nbsp; Crafted by **Juno Gamer** &nbsp;|&nbsp; **EXYNOS** ⚡
+Powered by [Baileys](https://github.com/WhiskeySockets/Baileys) &nbsp;|&nbsp; Crafted by **Juno Gamer** &nbsp;|&nbsp; **EXYNOS** 
+
 
 </div>
