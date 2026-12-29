@@ -2,7 +2,7 @@
 
 <img src="https://cosmo-uploader.onrender.com/dl/KLQny1Y_Bq76" alt="EXYNOS" width="420">
 
-<h1>⚡ EXYNOS</h1>
+<h1> EXYNOS</h1>
 
 <p><b>EXYNOS is a fast multi-device WhatsApp bot built with Node.js — 204 commands, top class.</b></p>
 
