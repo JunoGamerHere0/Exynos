@@ -123,6 +123,9 @@ Set these as environment variables on your host.
 | `PREFIX` / `HANDLER` | No | Command prefix. Default `.` — use `null` for no prefix, or any emoji like 🔥. `HANDLER` is an alias. |
 | `BOT_INFO` | No | Menu info in the format `Name;Owner;PhotoURL`. Default name **Exynos**. |
 | `MODE` / `WORK_TYPE` | No | `public` (everyone) or `private` (owner only). `WORK_TYPE` is an alias. |
+| `RAILWAY_API` | No | Railway token (Account Settings > Tokens). Needed only for `.update` / `.setvar` owner commands on Railway. |
+| `RENDER_API` | No | Render API key (Account Settings > API Keys). Needed only for `.update` / `.setvar` on Render. |
+| `DATABASE_URL` | No | Optional database URL. Not required to run the bot. |
 | `SESSION_URL` | No | Session site URL. Default `https://exynos-session.up.railway.app`. |
 
 <details>
