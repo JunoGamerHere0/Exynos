@@ -1,9 +1,8 @@
 {
-  "version": "5.1.3",
+  "version": "5.1.4",
   "changes": [
+    "Auth sync size fix",
     "Menu photo only, no link text",
-    "Menu one bubble fixed",
-    "Owner name Exynos",
     "WhatsApp update command"
   ]
 }
