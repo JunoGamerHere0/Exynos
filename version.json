@@ -1,8 +1,8 @@
 {
-  "version": "5.1.4",
+  "version": "5.1.5",
   "changes": [
-    "Auth sync size fix",
-    "Menu photo only, no link text",
-    "WhatsApp update command"
+    "yta fixed",
+    "vv fixed",
+    "url fixed"
   ]
 }
