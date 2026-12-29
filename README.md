@@ -120,9 +120,9 @@ Set these as environment variables on your host.
 |---|:---:|---|
 | `SESSION_ID` | Yes | Your `EXYNOS~XXXXXXXX` session ID from the session site. |
 | `OWNER_NUMBER` | Yes | Your number with country code, digits only (for example `919876543210`). |
-| `PREFIX` | No | Command prefix. Default `.` — use `null` for no prefix, or any emoji like 🔥. |
+| `PREFIX` / `HANDLER` | No | Command prefix. Default `.` — use `null` for no prefix, or any emoji like 🔥. `HANDLER` is an alias. |
 | `BOT_INFO` | No | Menu info in the format `Name;Owner;PhotoURL`. Default name **Exynos**. |
-| `MODE` | No | `public` (everyone) or `private` (owner only). |
+| `MODE` / `WORK_TYPE` | No | `public` (everyone) or `private` (owner only). `WORK_TYPE` is an alias. |
 | `SESSION_URL` | No | Session site URL. Default `https://exynos-session.up.railway.app`. |
 
 <details>
