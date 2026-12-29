@@ -1,7 +1,6 @@
 {
-  "version": "5.2.4",
+  "version": "5.2.5",
   "changes": [
-    "vv fixed",
-    "calendar fixed"
+    "vv fixed"
   ]
 }
