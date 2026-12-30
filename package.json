@@ -19,7 +19,8 @@
     "youtubei.js": "^18.3.0",
     "bgutils-js": "^4.0.3",
     "jsdom": "^26.0.0",
-    "wa-sticker-formatter": "^5.0.0"
+    "wa-sticker-formatter": "^5.0.0",
+    "emoji-mixer": "^2.1.0"
   },
   "changes": []
 }
