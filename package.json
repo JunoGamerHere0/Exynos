@@ -21,6 +21,7 @@
     "jsdom": "^26.0.0"
   },
   "changes": [
-    "Update Message Fixed"
+    "Update Message Fixed",
+    "Update Count Fixed"
   ]
 }
