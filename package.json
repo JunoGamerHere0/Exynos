@@ -1,6 +1,6 @@
 {
   "name": "exynos",
-  "version": "5.2.7",
+  "version": "5.0.0",
   "description": "Exynos WhatsApp Bot",
   "main": "index.js",
   "type": "commonjs",
