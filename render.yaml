@@ -1,16 +1,32 @@
+# Exynos on Render (free plan)
+# SESSION_ID is downloaded from the session site on every start.
+# Free plan has no persistent disk, so runtime data is lost on redeploy.
+# RENDER_API_KEY lets .setvar save values on Render and redeploy itself
+# (RENDER_SERVICE_ID is added by Render automatically).
 services:
   - type: web
     name: exynos
     runtime: docker
+    dockerfilePath: ./Dockerfile
     plan: free
+    healthCheckPath: /
+    autoDeploy: false
     envVars:
       - key: SESSION_ID
         sync: false
       - key: SESSION_URL
-        value: https://exynos-session.up.railway.app
+        value: https://exynos-session.vercel.app
       - key: OWNER_NUMBER
         sync: false
+      - key: RENDER_API_KEY
+        sync: false
+      - key: BOT_NAME
+        value: Exynos
       - key: PREFIX
         value: "."
       - key: MODE
         value: public
+      - key: PING
+        value: Exynos
+      - key: CAPTION
+        value: Powered By Exynos!
