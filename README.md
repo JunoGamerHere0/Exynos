@@ -9,7 +9,7 @@
 <p>
   <a href="https://exynos-session.vercel.app/"><img src="https://img.shields.io/badge/WEBSITE-000000?style=for-the-badge" alt="WEBSITE"></a>
   <a href="https://whatsapp.com/channel/0029VbDqfarI1rcbOA5ueQ1B"><img src="https://img.shields.io/badge/CHANNEL-000000?style=for-the-badge&logo=whatsapp&logoColor=white" alt="CHANNEL"></a>
-  <a href="https://chat.whatsapp.com/BiPcubu77Ep3S7QTZheM0K"><img src="https://img.shields.io/badge/GROUP-000000?style=for-the-badge&logo=whatsapp&logoColor=white" alt="GROUP"></a>
+  <a href="https://chat.whatsapp.com/IB0HUSQ1ADvDHz1pAI4q4G_"><img src="https://img.shields.io/badge/GROUP-000000?style=for-the-badge&logo=whatsapp&logoColor=white" alt="GROUP"></a>
 </p>
 
 <p>
@@ -178,7 +178,7 @@ Send `.menu` in WhatsApp to see the full list.
 | Invalid session | Re-copy the full ID including `EXYNOS~`, or generate a new one on the website. |
 | Bot sleeps on free host | Free plans sleep when idle. Use a monitor like UptimeRobot or a VPS. |
 
-Still stuck? Ask in the [WhatsApp group](https://chat.whatsapp.com/BiPcubu77Ep3S7QTZheM0K).
+Still stuck? Ask in the [WhatsApp group](https://chat.whatsapp.com/IB0HUSQ1ADvDHz1pAI4q4G_).
 
 ---
 
@@ -198,7 +198,7 @@ This project is not affiliated with or endorsed by WhatsApp or Meta. Use it at y
 >
 > - **Website / Session:** https://exynos-session.vercel.app/
 > - **WhatsApp Channel:** https://whatsapp.com/channel/0029VbDqfarI1rcbOA5ueQ1B
-> - **WhatsApp Group:** https://chat.whatsapp.com/BiPcubu77Ep3S7QTZheM0K
+> - **WhatsApp Group:** https://chat.whatsapp.com/IB0HUSQ1ADvDHz1pAI4q4G_
 
 ---
 
