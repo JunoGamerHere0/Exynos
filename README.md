@@ -7,13 +7,13 @@
 <p><b>EXYNOS is a fast multi-device WhatsApp bot built with Node.js — 204 commands, top class.</b></p>
 
 <p>
-  <a href="https://exynos-session.up.railway.app"><img src="https://img.shields.io/badge/WEBSITE-000000?style=for-the-badge" alt="WEBSITE"></a>
+  <a href="https://exynos-session.vercel.app/"><img src="https://img.shields.io/badge/WEBSITE-000000?style=for-the-badge" alt="WEBSITE"></a>
   <a href="https://chat.whatsapp.com/BiPcubu77Ep3S7QTZheM0K"><img src="https://img.shields.io/badge/CHANNEL-000000?style=for-the-badge&logo=whatsapp&logoColor=white" alt="CHANNEL"></a>
   <a href="https://chat.whatsapp.com/BiPcubu77Ep3S7QTZheM0K"><img src="https://img.shields.io/badge/GROUP-000000?style=for-the-badge&logo=whatsapp&logoColor=white" alt="GROUP"></a>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Commands-204-FF2A2A?style=for-the-badge" alt="204 commands">
+  <img src="https://img.shields.io/badge/Commands-204-FF2A2A?style=for-the-badge" alt="200+ commands">
   <img src="https://img.shields.io/badge/Node.js-20+-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js">
   <img src="https://img.shields.io/badge/Deploy-Free-000000?style=for-the-badge" alt="Free deploy">
 </p>
