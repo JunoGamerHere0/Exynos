@@ -4,7 +4,7 @@
 
 <h1> EXYNOS</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=FF2A2A&center=true&vCenter=true&width=600&lines=EXYNOS;Powered+By+Exynos!;Multi-Device+WhatsApp+Bot" alt="EXYNOS">
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=28&duration=3000&pause=1000&color=FF2A2A&center=true&vCenter=true&width=600&lines=EXYNOS;Powered+By+Exynos!;Multi-Device+WhatsApp+Bot" alt="EXYNOS">
 
 <p>
   <a href="https://exynos-session.vercel.app/"><img src="https://img.shields.io/badge/WEBSITE-000000?style=for-the-badge" alt="WEBSITE"></a>
