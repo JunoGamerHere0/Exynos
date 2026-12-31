@@ -2,9 +2,9 @@
 
 <img src="lib/assets/exynos.gif" alt="EXYNOS" width="420">
 
-<h1> EXYNOS</h1>
+<img src="https://readme-typing-svg.demolab.com?font=Michroma&size=42&duration=1&pause=100000&color=FFFFFF&center=true&vCenter=true&width=600&height=70&lines=EXYNOS" alt="EXYNOS">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=28&duration=3000&pause=1000&color=FF2A2A&center=true&vCenter=true&width=600&lines=EXYNOS;Powered+By+Exynos!;Multi-Device+WhatsApp+Bot" alt="EXYNOS">
+<img src="https://readme-typing-svg.demolab.com?font=Michroma&weight=900&size=28&duration=3000&pause=1000&color=FF2A2A&center=true&vCenter=true&width=600&lines=EXYNOS;Powered+By+Exynos!;Multi-Device+WhatsApp+Bot" alt="EXYNOS">
 
 <p>
   <a href="https://exynos-session.vercel.app/"><img src="https://img.shields.io/badge/WEBSITE-000000?style=for-the-badge" alt="WEBSITE"></a>
@@ -26,7 +26,7 @@
 
 - **200+ working commands** — group, download, media, tools, fun, AI, mail and more.
 - **Quick pairing.** Link WhatsApp with QR or pair code **EXYNOS00** and get a short session ID (`EXYNOS~XXXXXXXX`). Session ID comes to your WhatsApp self chat.
-- **Exynos-style menu** with your photo, bot name, owner, prefix, platform, runtime.
+- **Phoenix-style menu** with your photo, bot name, owner, prefix, platform, runtime.
 - **Your prefix, your style.** Default `.` — change it to any symbol or emoji, or `null` for no prefix.
 - **Deploy anywhere free.** Render, Railway, Heroku, Koyeb or your own VPS. No card needed for the session site.
 - **Group protection.** Antilink, antidelete, antibadword, warn system, welcome/goodbye, anticall.
