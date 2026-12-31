@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://cosmo-uploader.onrender.com/dl/KLQny1Y_Bq76" alt="EXYNOS" width="420">
+<img src="assets/exynos.gif" alt="EXYNOS" width="420">
 
 <h1> EXYNOS</h1>
 
