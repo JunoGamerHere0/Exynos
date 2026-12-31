@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/exynos.gif" alt="EXYNOS" width="420">
+<img src="lib/assets/exynos.gif" alt="EXYNOS" width="420">
 
 <h1> EXYNOS</h1>
 
