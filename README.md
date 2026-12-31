@@ -54,7 +54,7 @@
 <p align="center">
   <a href="https://heroku.com/deploy?template=https://github.com/JunoGamerHere0/Exynos"><img src="https://www.herokucdn.com/deploy/button.svg" alt="Deploy to Heroku"></a>
   <a href="https://render.com/deploy?repo=https://github.com/JunoGamerHere0/Exynos"><img src="https://render.com/images/deploy-to-render-button.svg" alt="Deploy to Render"></a>
-  <a href="https://railway.com/deploy/exynos?referralCode=doXab2&utm_medium=integration&utm_source=template&utm_campaign=generic"><img src="https://railway.app/button.svg" alt="Deploy on Railway"></a>
+  <a href="https://railway.com/new/template/exynos?referralCode=doXab2&utm_medium=integration&utm_source=template&utm_campaign=generic"><img src="https://railway.app/button.svg" alt="Deploy on Railway"></a>
   <a href="https://app.koyeb.com/deploy?type=git&repository=https://github.com/JunoGamerHere0/Exynos&branch=main&name=exynos"><img src="https://www.koyeb.com/static/images/deploy/button.svg" alt="Deploy to Koyeb"></a>
 </p>
 
