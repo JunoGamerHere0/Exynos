@@ -9,7 +9,7 @@
     },
     "SESSION_URL": {
       "description": "Session site URL",
-      "value": "https://exynos-session.up.railway.app"
+      "value": "https://exynos-session.vercel.app"
     },
     "BOT_INFO": {
       "description": "BotName;OwnerName;PhotoURL",
