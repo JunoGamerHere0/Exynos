@@ -4,16 +4,16 @@
 
 <h1> EXYNOS</h1>
 
-<p><b>EXYNOS is a fast multi-device WhatsApp bot built with Node.js — 204 commands, top class.</b></p>
+<p><b>EXYNOS is a fast multi-device WhatsApp bot built with Node.js — 200+ commands, top class.</b></p>
 
 <p>
   <a href="https://exynos-session.vercel.app/"><img src="https://img.shields.io/badge/WEBSITE-000000?style=for-the-badge" alt="WEBSITE"></a>
-  <a href="https://chat.whatsapp.com/BiPcubu77Ep3S7QTZheM0K"><img src="https://img.shields.io/badge/CHANNEL-000000?style=for-the-badge&logo=whatsapp&logoColor=white" alt="CHANNEL"></a>
+  <a href="https://whatsapp.com/channel/0029VbDqfarI1rcbOA5ueQ1B"><img src="https://img.shields.io/badge/CHANNEL-000000?style=for-the-badge&logo=whatsapp&logoColor=white" alt="CHANNEL"></a>
   <a href="https://chat.whatsapp.com/BiPcubu77Ep3S7QTZheM0K"><img src="https://img.shields.io/badge/GROUP-000000?style=for-the-badge&logo=whatsapp&logoColor=white" alt="GROUP"></a>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Commands-204-FF2A2A?style=for-the-badge" alt="200+ commands">
+  <img src="https://img.shields.io/badge/Commands-200%2B-FF2A2A?style=for-the-badge" alt="200+ commands">
   <img src="https://img.shields.io/badge/Node.js-20+-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js">
   <img src="https://img.shields.io/badge/Deploy-Free-000000?style=for-the-badge" alt="Free deploy">
 </p>
@@ -24,7 +24,7 @@
 
 ## Features
 
-- **204 working commands** — group, download, media, tools, fun, AI, mail and more.
+- **200+ working commands** — group, download, media, tools, fun, AI, mail and more.
 - **Quick pairing.** Link WhatsApp with QR or pair code **EXYNOS00** and get a short session ID (`EXYNOS~XXXXXXXX`). Session ID comes to your WhatsApp self chat.
 - **Phoenix-style menu** with your photo, bot name, owner, prefix, platform, runtime.
 - **Your prefix, your style.** Default `.` — change it to any symbol or emoji, or `null` for no prefix.
@@ -39,7 +39,7 @@
 
 | Step | Action |
 |:---:|---|
-| **1** | Open **[exynos-session.up.railway.app](https://exynos-session.up.railway.app)** and pair your WhatsApp (QR or pair code **EXYNOS00**) to get a session ID (`EXYNOS~XXXXXXXX`). |
+| **1** | Open **[exynos-session.vercel.app](https://exynos-session.vercel.app/)** and pair your WhatsApp (QR or pair code **EXYNOS00**) to get a session ID (`EXYNOS~XXXXXXXX`). |
 | **2** | **Fork** this repository to your GitHub account. |
 | **3** | **Deploy** it on a host below and add your variables. |
 | **4** | Send `.menu` to your bot on WhatsApp. |
@@ -125,9 +125,6 @@ Set these as environment variables on your host.
 | `MODE` / `WORK_TYPE` | No | `public` (everyone) or `private` (owner only). `WORK_TYPE` is an alias. |
 | `RAILWAY_API` | No | Railway token (Account Settings > Tokens). Needed only for `.update` / `.setvar` owner commands on Railway. |
 | `RENDER_API` | No | Render API key (Account Settings > API Keys). Needed only for `.update` / `.setvar` on Render. |
-| `MONGODB_URI` | No | Optional MongoDB connection string. When set, bot settings are saved in MongoDB and survive redeploys. Not required to run the bot. |
-| `DATABASE_URL` | No | Optional database URL. A `mongodb://` / `mongodb+srv://` value works like `MONGODB_URI`. Not required to run the bot. |
-| `SESSION_URL` | No | Session site URL. Default `https://exynos-session.up.railway.app`. |
 
 <details>
 <summary><b>Example <code>.env</code></b></summary>
@@ -147,7 +144,7 @@ Change things anytime from WhatsApp: `.setprefix !`, `.setmenuinfo Name;Owner;Ph
 
 ---
 
-## Commands (204)
+## Commands (200+)
 
 | Category | Count | Examples |
 |---|:---:|---|
@@ -199,8 +196,8 @@ This project is not affiliated with or endorsed by WhatsApp or Meta. Use it at y
 > [!TIP]
 > **Join EXYNOS to get updates, new features and help from other users.**
 >
-> - **Website / Session:** https://exynos-session.up.railway.app
-> - **WhatsApp Channel:** https://chat.whatsapp.com/BiPcubu77Ep3S7QTZheM0K
+> - **Website / Session:** https://exynos-session.vercel.app/
+> - **WhatsApp Channel:** https://whatsapp.com/channel/0029VbDqfarI1rcbOA5ueQ1B
 > - **WhatsApp Group:** https://chat.whatsapp.com/BiPcubu77Ep3S7QTZheM0K
 
 ---
@@ -214,7 +211,7 @@ This project is not affiliated with or endorsed by WhatsApp or Meta. Use it at y
 
 <p>
   <a href="https://github.com/JunoGamerHere0"><img src="https://img.shields.io/badge/GitHub-JunoGamerHere0-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://chat.whatsapp.com/BiPcubu77Ep3S7QTZheM0K"><img src="https://img.shields.io/badge/Follow-Channel-FF2A2A?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=000000" alt="Follow the channel"></a>
+  <a href="https://whatsapp.com/channel/0029VbDqfarI1rcbOA5ueQ1B"><img src="https://img.shields.io/badge/Follow-Channel-FF2A2A?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=000000" alt="Follow the channel"></a>
 </p>
 
 <p><i>If EXYNOS helps you, give the repo a star ⭐ It keeps the project going.</i></p>
