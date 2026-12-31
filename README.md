@@ -4,7 +4,7 @@
 
 <h1> EXYNOS</h1>
 
-<p><b>EXYNOS is a fast multi-device WhatsApp bot built with Node.js — 200+ commands, top class.</b></p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=FF2A2A&center=true&vCenter=true&width=600&lines=EXYNOS;Powered+By+Exynos!;Multi-Device+WhatsApp+Bot" alt="EXYNOS">
 
 <p>
   <a href="https://exynos-session.vercel.app/"><img src="https://img.shields.io/badge/WEBSITE-000000?style=for-the-badge" alt="WEBSITE"></a>
