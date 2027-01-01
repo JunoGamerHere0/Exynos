@@ -26,7 +26,7 @@
 
 - **200+ working commands** — group, download, media, tools, fun, AI, mail and more.
 - **Quick pairing.** Link WhatsApp with QR or pair code **EXYNOS00** and get a short session ID (`EXYNOS~XXXXXXXX`). Session ID comes to your WhatsApp self chat.
-- **Phoenix-style menu** with your photo, bot name, owner, prefix, platform, runtime.
+- **Exynos-style menu** with your photo, bot name, owner, prefix, platform, runtime.
 - **Your prefix, your style.** Default `.` — change it to any symbol or emoji, or `null` for no prefix.
 - **Deploy anywhere free.** Render, Railway, Heroku, Koyeb or your own VPS. No card needed for the session site.
 - **Group protection.** Antilink, antidelete, antibadword, warn system, welcome/goodbye, anticall.
