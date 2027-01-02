@@ -21,7 +21,10 @@
     "jsdom": "^26.0.0",
     "wa-sticker-formatter": "^5.0.0",
     "emoji-mixer": "^2.1.0",
-    "mongodb": "^6.22.0"
+    "mongodb": "^6.22.0",
+    "baileys": "npm:@whiskeysockets/baileys@7.3.1",
+    "baileys-voip": "0.1.4",
+    "node-datachannel": "0.33.6"
   },
   "changes": []
 }
