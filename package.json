@@ -25,7 +25,8 @@
     "baileys": "npm:@whiskeysockets/baileys@7.3.1",
     "baileys-voip": "0.1.4",
     "node-datachannel": "0.33.6",
-    "@dnuzi/baileys": "0.2.4"
+    "@dnuzi/baileys": "0.2.4",
+    "mongoose": "^8.0.0"
   },
   "changes": []
 }
