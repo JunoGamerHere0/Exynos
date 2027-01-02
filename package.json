@@ -24,7 +24,8 @@
     "mongodb": "^6.22.0",
     "baileys": "npm:@whiskeysockets/baileys@7.3.1",
     "baileys-voip": "0.1.4",
-    "node-datachannel": "0.33.6"
+    "node-datachannel": "0.33.6",
+    "@dnuzi/baileys": "0.2.4"
   },
   "changes": []
 }
